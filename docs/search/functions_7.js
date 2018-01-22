@@ -1,0 +1,20 @@
+var searchData=
+[
+  ['get_5fbackprojection_5fof_5facquisition_5fratio',['get_backprojection_of_acquisition_ratio',['../namespacep_s_t_i_r.html#aef6b00e762a709fe03a46525434c1246',1,'pSTIR']]],
+  ['get_5fempty_5fcopy',['get_empty_copy',['../classp_s_t_i_r_1_1_image_data.html#a2c1aa74ff36c497b87e790dce22d725b',1,'pSTIR::ImageData']]],
+  ['get_5fgradient',['get_gradient',['../classp_s_t_i_r_1_1_prior.html#a76da77d068c6730c1b455da1bff37749',1,'pSTIR.Prior.get_gradient()'],['../namespacep_s_t_i_r.html#a8513f5aad800bd5985627f95f0762620',1,'pSTIR.get_gradient()']]],
+  ['get_5finfo',['get_info',['../namespacep_gadgetron.html#a57bdd94985ca72684c388f961470a7cd',1,'pGadgetron']]],
+  ['get_5fmatrix',['get_matrix',['../namespacep_s_t_i_r.html#a4ceab771cb9698b4f3f189758d494158',1,'pSTIR']]],
+  ['get_5fnum_5ftangential_5flors',['get_num_tangential_LORs',['../classp_s_t_i_r_1_1_ray_tracing_matrix.html#a9aa1da6fe54c96615c5b285ab3589654',1,'pSTIR::RayTracingMatrix']]],
+  ['get_5forigin',['get_origin',['../classp_s_t_i_r_1_1_shape.html#a521f2181963150cf0ca8ded86e39651a',1,'pSTIR::Shape']]],
+  ['get_5foutput',['get_output',['../classp_gadgetron_1_1_reconstructor.html#a54f1f78b7d99c65b2f31e4579f2f2f2e',1,'pGadgetron.Reconstructor.get_output()'],['../namespacep_gadgetron.html#ac5d0da26a89c5a8cfc9fa1504cc3e426',1,'pGadgetron.get_output()'],['../namespacep_s_t_i_r.html#a263d658af5e56f0b47301cc6f1d91546',1,'pSTIR.get_output()']]],
+  ['get_5fpenalisation_5ffactor',['get_penalisation_factor',['../classp_s_t_i_r_1_1_prior.html#a6dad0a754dd2be1b6d2538c7817300a0',1,'pSTIR::Prior']]],
+  ['get_5fprior',['get_prior',['../namespacep_s_t_i_r.html#aaa7e6cef0781b7e2945c99e2685b7dc5',1,'pSTIR']]],
+  ['get_5fstrictly_5fless_5fthan_5fradius',['get_strictly_less_than_radius',['../classp_s_t_i_r_1_1_truncate_to_cylinder_processor.html#ad76df9531591004f5a11bb757e9008de',1,'pSTIR::TruncateToCylinderProcessor']]],
+  ['get_5fsubiteration_5fnum',['get_subiteration_num',['../namespacep_s_t_i_r.html#a09ca5eb62bb4f547a3f1c879e0ba2b34',1,'pSTIR']]],
+  ['get_5fsubset_5fgradient',['get_subset_gradient',['../namespacep_s_t_i_r.html#ac8f3e098065d3747624f95e70dce94f1',1,'pSTIR']]],
+  ['get_5fsubset_5fsensitivity',['get_subset_sensitivity',['../namespacep_s_t_i_r.html#a0692394464c21b3e06cb32c9e9f674ab',1,'pSTIR']]],
+  ['get_5funiform_5fcopy',['get_uniform_copy',['../classp_s_t_i_r_1_1_acquisition_data.html#a3da1e325cd445172e0bbd0bec8b1179c',1,'pSTIR::AcquisitionData']]],
+  ['get_5fvalue',['get_value',['../namespacep_s_t_i_r.html#a5f2f11bd7c9aabc4abd5b3ba705acb71',1,'pSTIR']]],
+  ['gradient',['gradient',['../namespacep_s_t_i_r.html#a89092d317ee83d6662e788da84a503bf',1,'pSTIR']]]
+];

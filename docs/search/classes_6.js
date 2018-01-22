@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['gadget',['Gadget',['../classp_gadgetron_1_1_gadget.html',1,'pGadgetron.Gadget'],['../class_gadget.html',1,'Gadget']]],
+  ['gadgetchain',['GadgetChain',['../classp_gadgetron_1_1_gadget_chain.html',1,'pGadgetron.GadgetChain'],['../class_gadget_chain.html',1,'GadgetChain']]],
+  ['gadgethandle',['GadgetHandle',['../class_gadget_handle.html',1,'']]],
+  ['gadgetmessageconfigurationfile',['GadgetMessageConfigurationFile',['../struct_gadget_message_configuration_file.html',1,'']]],
+  ['gadgetmessageidentifier',['GadgetMessageIdentifier',['../struct_gadget_message_identifier.html',1,'']]],
+  ['gadgetmessagescript',['GadgetMessageScript',['../struct_gadget_message_script.html',1,'']]],
+  ['gadgetronclientacquisitionmessagecollector',['GadgetronClientAcquisitionMessageCollector',['../class_gadgetron_client_acquisition_message_collector.html',1,'']]],
+  ['gadgetronclientconnector',['GadgetronClientConnector',['../class_gadgetron_client_connector.html',1,'']]],
+  ['gadgetronclientexception',['GadgetronClientException',['../class_gadgetron_client_exception.html',1,'']]],
+  ['gadgetronclientimagemessagecollector',['GadgetronClientImageMessageCollector',['../class_gadgetron_client_image_message_collector.html',1,'']]],
+  ['gadgetronclientmessagereader',['GadgetronClientMessageReader',['../class_gadgetron_client_message_reader.html',1,'']]],
+  ['genericreconcartesiangrappagadget',['GenericReconCartesianGrappaGadget',['../class_generic_recon_cartesian_grappa_gadget.html',1,'']]],
+  ['genericreconcartesianreferenceprepgadget',['GenericReconCartesianReferencePrepGadget',['../class_generic_recon_cartesian_reference_prep_gadget.html',1,'']]],
+  ['genericreconfieldofviewadjustmentgadget',['GenericReconFieldOfViewAdjustmentGadget',['../class_generic_recon_field_of_view_adjustment_gadget.html',1,'']]],
+  ['genericreconimagearrayscalinggadget',['GenericReconImageArrayScalingGadget',['../class_generic_recon_image_array_scaling_gadget.html',1,'']]],
+  ['gtconnector',['GTConnector',['../class_g_t_connector.html',1,'']]]
+];

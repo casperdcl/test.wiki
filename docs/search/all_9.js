@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['image',['Image',['../classp_gadgetron_1_1_image.html',1,'pGadgetron.Image'],['../namespaceusing__acquisition__model.html#a07753f193619e7f00125d42321856051',1,'using_acquisition_model.image()'],['../namespacep_gadgetron.html#a99007ae77a52750a7687c4dcd7b454c5',1,'pGadgetron.image()'],['../namespacep_s_t_i_r.html#abc8da2e50a2cdd1c0cc443ee6812ee3c',1,'pSTIR.image()']]],
+  ['image_5farray',['image_array',['../namespacefully__sampled__recon__three__chains.html#a66571f6db4984408a8d11a9f3f6bb8c0',1,'fully_sampled_recon_three_chains']]],
+  ['image_5fdata_5fprocessor',['image_data_processor',['../namespaceosem__reconstruction.html#a304a5b380c2a0ab3de14cb061ce00052',1,'osem_reconstruction']]],
+  ['image_5fdimensions',['image_dimensions',['../classp_gadgetron_1_1_coil_image_data.html#ad54fa2be0eca60cab31c630b53433cd4',1,'pGadgetron::CoilImageData']]],
+  ['imagearraysplitgadget',['ImageArraySplitGadget',['../class_image_array_split_gadget.html',1,'']]],
+  ['imagedata',['ImageData',['../classp_gadgetron_1_1_image_data.html',1,'pGadgetron.ImageData'],['../classp_s_t_i_r_1_1_image_data.html',1,'pSTIR.ImageData']]],
+  ['imagedataprocessor',['ImageDataProcessor',['../classp_gadgetron_1_1_image_data_processor.html',1,'pGadgetron.ImageDataProcessor'],['../classp_s_t_i_r_1_1_image_data_processor.html',1,'pSTIR.ImageDataProcessor']]],
+  ['imagefinishgadget',['ImageFinishGadget',['../class_image_finish_gadget.html',1,'']]],
+  ['imagesprocessor',['ImagesProcessor',['../class_images_processor.html',1,'']]],
+  ['imagesreconstructor',['ImagesReconstructor',['../class_images_reconstructor.html',1,'']]],
+  ['imagesvector',['ImagesVector',['../class_images_vector.html',1,'']]],
+  ['imagewrap',['ImageWrap',['../class_image_wrap.html',1,'']]],
+  ['initialise',['initialise',['../classp_s_t_i_r_1_1_image_data.html#ac6bd154e790598e55aa0cb2277472b20',1,'pSTIR::ImageData']]],
+  ['input_5fdata',['input_data',['../classp_gadgetron_1_1_reconstructor.html#a4cca6bdfd10191050bf8bc14e5afe8f5',1,'pGadgetron::Reconstructor']]],
+  ['io',['io',['../namespaceio.html',1,'']]],
+  ['ismrmrdacqmsgreader',['IsmrmrdAcqMsgReader',['../class_ismrmrd_acq_msg_reader.html',1,'']]],
+  ['ismrmrdacqmsgwriter',['IsmrmrdAcqMsgWriter',['../class_ismrmrd_acq_msg_writer.html',1,'']]],
+  ['ismrmrdimgmsgreader',['IsmrmrdImgMsgReader',['../class_ismrmrd_img_msg_reader.html',1,'']]],
+  ['ismrmrdimgmsgwriter',['IsmrmrdImgMsgWriter',['../class_ismrmrd_img_msg_writer.html',1,'']]],
+  ['iterativereconstructor',['IterativeReconstructor',['../classp_s_t_i_r_1_1_iterative_reconstructor.html',1,'pSTIR']]],
+  ['iutilities_2ecpp',['iutilities.cpp',['../iutilities_8cpp.html',1,'']]]
+];

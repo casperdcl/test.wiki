@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['petacquisitiondata',['PETAcquisitionData',['../class_p_e_t_acquisition_data.html',1,'']]],
+  ['petacquisitiondatainfile',['PETAcquisitionDataInFile',['../class_p_e_t_acquisition_data_in_file.html',1,'']]],
+  ['petacquisitiondatainmemory',['PETAcquisitionDataInMemory',['../class_p_e_t_acquisition_data_in_memory.html',1,'']]],
+  ['petacquisitionmodel',['PETAcquisitionModel',['../class_p_e_t_acquisition_model.html',1,'']]],
+  ['petacquisitionmodelusingmatrix',['PETAcquisitionModelUsingMatrix',['../class_p_e_t_acquisition_model_using_matrix.html',1,'']]],
+  ['petacquisitionsensitivitymodel',['PETAcquisitionSensitivityModel',['../class_p_e_t_acquisition_sensitivity_model.html',1,'']]],
+  ['petimagedata',['PETImageData',['../class_p_e_t_image_data.html',1,'']]],
+  ['petmr_5fdata_5fpath',['petmr_data_path',['../namespacep_utilities.html#a878c9a29efb0ca4b01955c4ceb0c44ff',1,'pUtilities']]],
+  ['pgadgetron',['pGadgetron',['../namespacep_gadgetron.html',1,'']]],
+  ['poissonloglikelihoodwithlinearmodelformean',['PoissonLogLikelihoodWithLinearModelForMean',['../classp_s_t_i_r_1_1_poisson_log_likelihood_with_linear_model_for_mean.html',1,'pSTIR']]],
+  ['poissonloglikelihoodwithlinearmodelformeanandprojdata',['PoissonLogLikelihoodWithLinearModelForMeanAndProjData',['../classp_s_t_i_r_1_1_poisson_log_likelihood_with_linear_model_for_mean_and_proj_data.html',1,'pSTIR']]],
+  ['preprocess_5facquisition_5fdata',['preprocess_acquisition_data',['../namespacep_gadgetron.html#a2642dd9e44f0308bb8bf167935bbeaa6',1,'pGadgetron']]],
+  ['prior',['Prior',['../classp_s_t_i_r_1_1_prior.html',1,'pSTIR.Prior'],['../namespacep_s_t_i_r.html#a1e02b7f71d420d6dce5b5331bf5e43cd',1,'pSTIR.prior()']]],
+  ['process',['process',['../classp_gadgetron_1_1_image_data.html#afc2b0939d653b0c714f6189ba135f54c',1,'pGadgetron.ImageData.process()'],['../classp_gadgetron_1_1_reconstructor.html#adae0b9716ebd1520894b8edd3dff22ef',1,'pGadgetron.Reconstructor.process()'],['../classp_gadgetron_1_1_image_data_processor.html#ad63cb29868f68dbb2e714a3218c270b2',1,'pGadgetron.ImageDataProcessor.process()'],['../classp_gadgetron_1_1_acquisition_data_processor.html#a87e6af1112eb4f89cbe8c9ec8d20eb14',1,'pGadgetron.AcquisitionDataProcessor.process()'],['../namespacep_gadgetron.html#a9e739899cf42ca04830d9393282e57a8',1,'pGadgetron.process()'],['../namespacep_s_t_i_r.html#a1a643556bba1ef492b0fc4f9a35059c8',1,'pSTIR.process()']]],
+  ['projdatafile',['ProjDataFile',['../class_proj_data_file.html',1,'']]],
+  ['pstir',['pSTIR',['../namespacep_s_t_i_r.html',1,'']]],
+  ['ptest',['pTest',['../classp_utilities_1_1p_test.html',1,'pUtilities']]],
+  ['putilities',['pUtilities',['../namespacep_utilities.html',1,'']]]
+];

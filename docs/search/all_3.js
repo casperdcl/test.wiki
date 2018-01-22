@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['calculate',['calculate',['../classp_gadgetron_1_1_coil_image_data.html#af2246e6d85a7f660895be029cec19a06',1,'pGadgetron.CoilImageData.calculate()'],['../classp_gadgetron_1_1_coil_sensitivity_data.html#ae887d560ac08e3c4ea2fd78039469a90',1,'pGadgetron.CoilSensitivityData.calculate()']]],
+  ['cartesiangrappareconstructor',['CartesianGRAPPAReconstructor',['../classp_gadgetron_1_1_cartesian_g_r_a_p_p_a_reconstructor.html',1,'pGadgetron']]],
+  ['chain_5flib_2eh',['chain_lib.h',['../chain__lib_8h.html',1,'']]],
+  ['checkraise',['CheckRaise',['../classp_utilities_1_1_check_raise.html',1,'pUtilities']]],
+  ['clone',['clone',['../classp_gadgetron_1_1_image_data.html#a13db7ddec3727d3e78158df0b52b0ba4',1,'pGadgetron.ImageData.clone()'],['../classp_s_t_i_r_1_1_image_data.html#a86067fa786aa4c004bf0b6a4b8327c6f',1,'pSTIR.ImageData.clone()'],['../classp_s_t_i_r_1_1_acquisition_data.html#a1d3f12cf5371dc1d9d166fd5cbe512c9',1,'pSTIR.AcquisitionData.clone()'],['../namespacep_gadgetron.html#a4b34a1ea6b70ed018167b5502fc90b77',1,'pGadgetron.clone()']]],
+  ['coil_5fsensitivity_5fmaps',['coil_sensitivity_maps',['../namespacecoil__sensitivity__maps.html',1,'']]],
+  ['coildata',['CoilData',['../class_coil_data.html',1,'']]],
+  ['coildataascfimage',['CoilDataAsCFImage',['../class_coil_data_as_c_f_image.html',1,'']]],
+  ['coildatacontainer',['CoilDataContainer',['../class_coil_data_container.html',1,'']]],
+  ['coildatavector',['CoilDataVector',['../class_coil_data_vector.html',1,'']]],
+  ['coilimagedata',['CoilImageData',['../classp_gadgetron_1_1_coil_image_data.html',1,'pGadgetron']]],
+  ['coilimagescontainer',['CoilImagesContainer',['../class_coil_images_container.html',1,'']]],
+  ['coilimagesvector',['CoilImagesVector',['../class_coil_images_vector.html',1,'']]],
+  ['coilsensitivitiesasimages',['CoilSensitivitiesAsImages',['../class_coil_sensitivities_as_images.html',1,'']]],
+  ['coilsensitivitiescontainer',['CoilSensitivitiesContainer',['../class_coil_sensitivities_container.html',1,'']]],
+  ['coilsensitivitydata',['CoilSensitivityData',['../classp_gadgetron_1_1_coil_sensitivity_data.html',1,'pGadgetron']]],
+  ['complextofloatgadget',['ComplexToFloatGadget',['../class_complex_to_float_gadget.html',1,'']]],
+  ['create_5funiform_5fimage',['create_uniform_image',['../classp_s_t_i_r_1_1_acquisition_data.html#aa1cb42ac4d0f6c981948db8b9f89fac6',1,'pSTIR::AcquisitionData']]],
+  ['csms',['CSMs',['../namespacecoil__sensitivity__maps.html#a8aa9f59b26ab024a637ece73003c456b',1,'coil_sensitivity_maps']]],
+  ['changelog',['ChangeLog',['../md__c_1__users_wps46139__documents__git_hub__s_i_r_f__c_h_a_n_g_e_s.html',1,'']]],
+  ['contributing',['Contributing',['../md__c_1__users_wps46139__documents__git_hub__s_i_r_f__c_o_n_t_r_i_b_u_t_i_n_g.html',1,'']]]
+];
