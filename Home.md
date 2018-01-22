@@ -1,5 +1,6 @@
 Welcome to the test wiki!
 
-Read the docs [here][docs]!
+Read the docs [here][docs-wiki] (wiki) or [here][docs-io] (website).
 
-[docs]: https://cdn.rawgit.com/wiki/casperdcl/test/docs
+[docs-wiki]: https://cdn.rawgit.com/wiki/casperdcl/test/docs/index.html
+[docs-io]: https://casperdcl.github.io/test
